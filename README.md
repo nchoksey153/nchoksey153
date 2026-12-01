@@ -14,11 +14,11 @@ I'm a Mechanical Engineering student at **Purdue University** passionate about a
 
 ### 🔭 What I'm Currently Working On
 
-- 🔧 **Precision Hermetic Technology** — Mechanical Engineering Intern, working under ISO 9000 and AS9100 Rev D. Reverse-engineering tooling, producing production drawings, and working with suppliers.
-- 🚀 **Purdue Experimental Turbine (PURPL)** — Mechanical subteam. Turbine blade investment casting, gating system design, CAD modifications, and structural analysis.
-- ⚗️ **Purdue Chem-E-Car** — Mechanical Design Lead. Leading mechanical design for the pressure-powered vehicle, including the rear axle and drivetrain redesign. The team qualified for the 2026 AIChE National competition.
-- 🔊 **HearLink** — Mechanical Lead. Building a wearable assistive communication device, from CAD and hardware integration to prototyping and testing.
-- 🏸 **Purdue Badminton Club** — President, leading a community of 350+ members.
+- 🔧 **Precision Hermetic Technology**: Mechanical Engineering Intern, working under ISO 9000 and AS9100 Rev D. Reverse-engineering tooling, producing production drawings, and working with suppliers.
+- 🚀 **Purdue Experimental Turbine (PURPL)**: Mechanical subteam. Turbine blade investment casting, gating system design, CAD modifications, and structural analysis.
+- ⚗️ **Purdue Chem-E-Car**: Mechanical Design Lead. Leading mechanical design for the pressure-powered vehicle, including the rear axle and drivetrain redesign. The team qualified for the 2026 AIChE National competition.
+- 🔊 **HearLink**: Mechanical Lead. Building a wearable assistive communication device, from CAD and hardware integration to prototyping and testing.
+- 🏸 **Purdue Badminton Club**: President, leading a community of 350+ members.
 
 ---
 
@@ -54,7 +54,7 @@ I'm a Mechanical Engineering student at **Purdue University** passionate about a
 
 ## 📂 Featured Projects
 
-### 🔨 Redesigned Hammer Stand — ME 264 Final Project
+### 🔨 Redesigned Hammer Stand (ME 264 Final Project)
 
 A full redesign of a hammer stand, from concept through manufacturing, DFA, and cost analysis. Oil rig concept, bottom-up CAD, 6 unique parts, 5.25 in hole spacing, 30 degree incline.
 
@@ -69,21 +69,21 @@ A full redesign of a hammer stand, from concept through manufacturing, DFA, and 
 
 <img src="images/exploded-assembly-v2.png" alt="Exploded view of the hammer stand assembly" width="600">
 
-### 🧪 Carbide Tool Reverse Engineering — Precision Hermetic Technology
+### 🧪 Carbide Tool Reverse Engineering (Precision Hermetic Technology)
 
 When the previous supplier stopped taking the work, I found a new supplier, measured the original tool with a Keyence optical comparator, rebuilt it in SolidWorks with full GD&T, and worked with the new supplier to get it manufactured.
 
 - Produced 500+ production drawings and doubled drawing output.
 - Work spans CAD modeling, dimensioning and tolerancing, inspection and verification, and supplier coordination, all under an AS9100 Rev D quality system.
 
-### ⚗️ Pressure Car — Purdue Chem-E-Car
+### ⚗️ Pressure Car (Purdue Chem-E-Car)
 
 Mechanical Design Lead for a pressure-powered competition vehicle.
 
 - Led the rear axle and drivetrain redesign, tested and recalibrated stopping precision, and validated the car through testing.
 - The team qualified for the 2026 AIChE National competition.
 
-### 🚀 Turbine Blade Investment Casting — Purdue Experimental Turbine (PURPL)
+### 🚀 Turbine Blade Investment Casting (Purdue Experimental Turbine (PURPL))
 
 Developing an investment casting process for turbine components.
 
@@ -91,7 +91,7 @@ Developing an investment casting process for turbine components.
 - Structural analysis on turbine hardware.
 - Exploring manufacturing methods for high-temperature aerospace applications.
 
-### ☀️ Solar-Powered Canoe — SoCal STEAM Challenge
+### ☀️ Solar-Powered Canoe (SoCal STEAM Challenge)
 
 Team Lead and Project Lead for two years on a 30-person team that designed and built a 16-foot solar-powered canoe from two 16-foot wooden planks.
 
@@ -99,7 +99,7 @@ Team Lead and Project Lead for two years on a 30-person team that designed and b
 - Fabricated the shell, supports, and battery and bilge-pump mounts. Redesigned the propulsion shaft angle and engine mount, wired the solar panels, battery, motor controller, and propulsion, and shortened cables to cut power loss.
 - **3rd-place competition finish.** The team medaled three consecutive years.
 
-### 🌀 Metamaterial Vibration Spring — Sir Squish-a-Lot
+### 🌀 Metamaterial Vibration Spring (Sir Squish-a-Lot)
 
 A 105-cell silicone metamaterial block, designed to hit a target stiffness and tested on the ADAMS Lab test rig. An inverse design challenge on top: find a cell pattern whose measured force curve matches a target.
 
@@ -120,6 +120,10 @@ Mechanical Lead on a wearable assistive communication device.
 ### 🏎️ Baja SAE
 
 Designed and manufactured components for an off-road racing vehicle.
+
+![Purdue Baja car on track](images/baja-car-action.jpg)
+
+![Purdue Baja car airborne](images/baja-car-airborne.jpg)
 
 - Worked on drivetrain components, bushings, and mechanical assemblies.
 - Gained hands-on experience with CNC machining and design for manufacturing.
