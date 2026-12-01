@@ -69,6 +69,33 @@ A full redesign of a hammer stand, from concept through manufacturing, DFA, and 
 
 <img src="images/exploded-assembly-v2.png" alt="Exploded view of the hammer stand assembly" width="600">
 
+### 📐 ME 16400 Engineering Graphics (Spring 2026)
+
+CAD and engineering drawing coursework in Siemens NX: sketching, solid modeling, assemblies, GD&T, and open-ended design labs.
+
+<img src="images/me164-wheel-rim.png" alt="Wheel rim with copper spokes" width="600">
+
+Wheel rim: 15 in diameter, 7 in wide, 24 copper spokes in brushed aluminum, built to 1985 Mustang 5.0 specs.
+
+<img src="images/me164-airfoil.png" alt="NACA airfoil sections" width="400">
+
+NACA airfoil sections modeled in Siemens NX.
+
+<img src="images/me164-impeller.png" alt="Curved blade centrifugal impeller" width="600">
+
+Curved blade centrifugal impeller in steel, 12 blades.
+
+<img src="images/me164-gyroscope.png" alt="Gyroscope assembly" width="600">
+
+Gyroscope assembly with a stainless steel rotor, inner and outer gimbals.
+
+<img src="images/me164-bearing-assembly.png" alt="Double bearing assembly exploded view" width="600">
+
+Double bearing assembly, exploded view with full GD&T.
+
+- Modeled NACA airfoil sections, a wheel rim, impellers, and a gyroscope in Siemens NX.
+- Produced full engineering drawings with GD&T, tolerance analysis, and material specs.
+
 ### 🧪 Carbide Tool Reverse Engineering (Precision Hermetic Technology)
 
 When the previous supplier stopped taking the work, I found a new supplier, measured the original tool with a Keyence optical comparator, rebuilt it in SolidWorks with full GD&T, and worked with the new supplier to get it manufactured.
